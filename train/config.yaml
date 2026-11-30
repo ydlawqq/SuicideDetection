@@ -1,0 +1,24 @@
+name: roberta-emoji
+
+model:
+  model_id: adorkin/xlm-roberta-en-ru-emoji
+
+data:
+  test_size: 0.15
+  seed: 42
+  max_length: 512
+
+training:
+  epochs: 5
+  batch_size: 16
+  lr: 5.2549280438836236e-06
+  weight_decay: 0.00021374329468565795
+  beta1: 0.9137069805515656
+  min_recall: 0.95
+  patience: 2
+  class_imbalance: pos_weight
+  save_path: 
+
+tuning:
+  n_trials: 10
+  epochs: 3
